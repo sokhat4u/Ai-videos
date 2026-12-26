@@ -1,0 +1,51 @@
+{
+  "character_name": "Sindhi AI Robot",
+  "source_image": "character_front.png",
+  "canvas_size": [
+    1024,
+    1024
+  ],
+  "visor_bbox": [
+    362,
+    212,
+    299,
+    186
+  ],
+  "head_pivot": [
+    512,
+    415
+  ],
+  "body_center": [
+    512,
+    540
+  ],
+  "chest_ai_heart": [
+    512,
+    535
+  ],
+  "brand_colors": {
+    "cyan_glow": "#37D4FF",
+    "pink_glow": "#FF6294",
+    "ajrak_red": "#8F1422",
+    "topi_gold": "#E6B422",
+    "visor_black": "#080B10",
+    "armor_white": "#F4F6F9"
+  },
+  "expressions": [
+    "happy",
+    "surprised",
+    "curious",
+    "explaining",
+    "wink",
+    "warning"
+  ],
+  "visemes": [
+    "REST",
+    "M_B_P",
+    "AA",
+    "AH",
+    "E_I",
+    "O_U",
+    "S_Z"
+  ]
+}

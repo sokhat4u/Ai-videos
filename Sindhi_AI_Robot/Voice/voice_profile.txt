@@ -1,0 +1,29 @@
+SINDHI AI ROBOT — PERMANENT ORIGINAL VOICE PROFILE
+==================================================
+Series: Sindhi AI Robot – Cinematic Tech Video Series
+Voice ID: sindhi_robot_ur_pk_v1
+Base Synthetic Engine: Microsoft Edge Neural TTS (edge-tts)
+Base Voice: ur-PK-UzmaNeural (Pakistani Urdu, Friendly, Positive)
+Vocal Character: Youthful, bright, adorable, warm, energetic, non-robotic
+Target Age Impression: 10–13 years old (fictional synthetic voice, does NOT clone or imitate any real person/child)
+
+POST-PROCESSING CHAIN (ffmpeg):
+  - highpass=f=95
+  - equalizer=f=320:t=q:w=1.2:g=1.5     (warmth)
+  - equalizer=f=3400:t=q:w=1.0:g=2.5    (clarity & presence)
+  - equalizer=f=7500:t=q:w=1.5:g=1.8    (bright airy sparkle)
+  - acompressor=threshold=-18dB:ratio=2.5:attack=8:release=80:makeup=2dB
+  - Peak Normalization: -1.5 dBFS (0.84 linear)
+  - Output Format: 48,000 Hz, mono, 16-bit PCM WAV
+
+EMOTION PRESETS:
+  - surprise_excited:         rate=+12%, pitch=+22Hz
+  - suspense_mysterious:      rate=+2%,  pitch=+16Hz
+  - explanation_enthusiastic: rate=+4%,  pitch=+19Hz
+  - reveal_dramatic:          rate=+2%,  pitch=+17Hz
+  - ending_cheerful:          rate=+18%, pitch=+24Hz
+
+PRONUNCIATION NOTE:
+  Always feed authentic Urdu Nastaliq script to ur-PK-UzmaNeural for natural
+  Pakistani Urdu accent & phoneme articulation. Preserve Roman Urdu verbatim
+  in production transcripts and on-screen subtitles.
